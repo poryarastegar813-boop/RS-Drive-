@@ -1,0 +1,6 @@
+{
+  "name": "RS Driver",
+  "description": "RS Driver — بازی رانندگی سه‌بعدی در جاده کوهستانی و ساحلی با سه خودروی اسپرت، مسابقه، تایم‌ترایل، عکاسی و پشتیبانی از زبان فارسی.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

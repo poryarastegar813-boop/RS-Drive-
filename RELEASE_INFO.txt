@@ -1,0 +1,31 @@
+RS DRIVER — PASSO SERA (ANDROID EDITION)
+RELEASE INFORMATION
+
+App Name: RS Driver
+Package Name: com.rsdrive.app
+Version Name: 1.0
+Version Code: 1
+Minimum SDK: 24 (Android 7.0)
+Target SDK: 36
+Compile SDK: 36.1
+Languages: Persian (فارسی, default) & English
+
+BUILD & SIGNING CONFIGURATION
+- Build System: Gradle (Kotlin DSL)
+- Release Build Type: isMinifyEnabled = false, Signing Config = release
+- Keystore File: my-upload-key.jks (keyAlias = "upload", RSA 2048-bit)
+- Release APK: release/RS-Driver-Android-v1.0-release.apk (86 MB)
+- APK SHA-256: e9e0428d60e92330c9f1b13585562b25937ee38c7e603e73cc37fa098647dd7c
+- apksigner Status: Verified (APK Signature Scheme v2 = true)
+- Certificate DN: CN=RS Driver, OU=Mobile, O=RS Driver, L=Tehran, ST=Tehran, C=IR
+- Certificate SHA-256: 684da13d8bfbcfde021dd7a86754eb4b1514accefe2e8058f43dd823e75d1690
+- Certificate SHA-1: 216dda626057a482e851c4255f4ce6f286f3d7bf
+
+OFFLINE & KNOWN LIMITATIONS
+- All 3D models, surfaces, textures, Vazirmatn fonts, shaders, sound effects, and music tracks are bundled locally under assets/strada/ and served offline.
+- Private Drive online multiplayer is unavailable in this standalone offline Android edition.
+- Photo Mode saves PNG captures to Pictures/RS Driver (Android 10+) or app-specific external Pictures storage (Android 7-9).
+
+INSTALLATION & STORE UPLOAD
+1. Upload release/RS-Driver-Android-v1.0-release.apk directly to Myket or install it on Android 7.0+.
+2. Keep my-upload-key.jks and its Store/Key passwords backed up permanently for all future updates.
